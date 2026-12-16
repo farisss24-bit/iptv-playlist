@@ -125,6 +125,10 @@ https://stream.atvsat.com/atvsatlive/smil:atvsatlive.smil/playlist.m3u8
 http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
 #EXTINF:-1 group-title="EG" tvg-id="CopticTV.eg@SD" tvg-logo="https://www.ctvchannel.tv/images/CTV-logo-white.png",Coptic TV (720p) [Not 24/7]
 https://ctv.icopts.app/CTV/index.fmp4.m3u8
+#EXTINF:-1 group-title="EG" tvg-id="DMC.eg@SD" tvg-logo="https://i.imgur.com/iy70Xxr.png",DMC (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc/index.m3u8
+#EXTINF:-1 group-title="EG" tvg-id="DMCDrama.eg@SD" tvg-logo="https://i.imgur.com/OOXylJI.png",DMC Drama (720p)
+http://edge01.cdn.omxx.net/live/ar/eg/dmc/dmc_drama/index.m3u8
 #EXTINF:-1 group-title="EG" tvg-id="ElRadio9090FM.eg@SD" tvg-logo="https://www.9090.fm/images/logo.png",El Radio 9090 FM (480p)
 https://9090video.mobtada.com/hls/stream.m3u8
 #EXTINF:-1 group-title="EG" tvg-id="ElbesharaGTV.us@SD" tvg-logo="https://i.imgur.com/b0Wx7pE.png",Elbeshara GTV (1080p) [Not 24/7]
@@ -3275,8 +3279,22 @@ http://edge01.cdn.omxx.net/live/ar/sa/mbc/mbc_power/index.m3u8
 https://cdn.bestream.io:19360/elfaro4/elfaro4.m3u8
 #EXTINF:-1 group-title="AE" tvg-id="NTVUAEHD.ae@SD" tvg-logo="https://play-lh.googleusercontent.com/YwH6c1AqIM7LFOIBx0taFOmdHeoyIhLChk8PZCEHMtdm06-fK4fmpmsTl9tMjDRHSvOtz6gFKQygccgXQgAVSTE",NTV UAE HD (720p)
 https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
+#EXTINF:-1 group-title="AE" tvg-id="OSNFamily.ae@SD" tvg-logo="https://i.imgur.com/UHKrdBL.png",OSN Family (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_Family/index.m3u8
+#EXTINF:-1 group-title="AE" tvg-id="OSNMezze.ae@SD" tvg-logo="https://i.imgur.com/BGypWYj.png",OSN Mezze (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/mezze/index.m3u8
 #EXTINF:-1 group-title="AE" tvg-id="OSNMoviesAction.ae@SD" tvg-logo="https://i.imgur.com/uOzyKup.png",OSN Movies Action (1080p)
 http://116.90.120.151:8000/play/a0ax/index.m3u8
+#EXTINF:-1 group-title="AE" tvg-id="OSNMoviesHollywood.ae@SD" tvg-logo="https://i.imgur.com/ygywH3O.png",OSN Movies Hollywood (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/movies_hollywood/index.m3u8
+#EXTINF:-1 group-title="AE" tvg-id="OSNSeriesPrime.ae@SD" tvg-logo="https://i.imgur.com/5UO3QHi.png",OSN Series Prime (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/crime/index.m3u8
+#EXTINF:-1 group-title="AE" tvg-id="OSNShowcase.ae@SD" tvg-logo="https://i.imgur.com/o43yDem.png",OSN Showcase (720p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/showcase/index.m3u8
+#EXTINF:-1 group-title="AE" tvg-id="OSNYahala.ae@SD" tvg-logo="https://i.imgur.com/FHyYEDC.png",OSN Yahala (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala/index.m3u8
+#EXTINF:-1 group-title="AE" tvg-id="OSNYahalaBilArabi.ae@SD" tvg-logo="https://i.imgur.com/963jtZb.png",OSN Yahala Bil Arabi (1080p)
+http://edge01.cdn.omxx.net/live/ar/ae/osn/yahala_bil_arabi/index.m3u8
 #EXTINF:-1 group-title="AE" tvg-id="PeaceTVChinese.ae@SD" tvg-logo="https://github.com/fawazahmed0/tiger/raw/master/peace/chinese.jpg",Peace TV Chinese (1080p)
 https://dzkyvlfyge.erbvr.com/PeaceTvChinese/index.m3u8
 #EXTINF:-1 group-title="AE" tvg-id="Pulse95Radio.ae@SD" tvg-logo="https://maraya.faulio.com/storage/mediagallery/60/26/fullhd_d5c3c81b0562a76bc63f073a5e0947f309b0215b.png",Pulse95 Radio (1080p)
@@ -3489,6 +3507,8 @@ https://d1mgh147xpmgs8.cloudfront.net/DeadlyWomen_GB.m3u8
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="DerTV.uk@SD" tvg-logo="https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Der%20TV.jpeg",Der TV
 https://stream.berosat.live/hls/der-tv/der-tv.m3u8
+#EXTINF:-1 group-title="UK" tvg-id="DMAX.uk@UK" tvg-logo="https://i.imgur.com/CDsoyjN.png",DMAX (United Kingdom) (576p)
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="DogtheBountyHunter.us@UK" tvg-logo="https://i.imgur.com/lMICupK.png",Dog the Bounty Hunter UK (1080p)
 https://amg00276-amg00276c11-rakuten-uk-3446.playouts.now.amagi.tv/playlist/amg00276-aetelevisionnetworksfast-dogthebountyhunterall-rakutenuk/playlist.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="DogWhisperer.us@UK" tvg-logo="https://i.imgur.com/tgWypVJ.png",Dog Whisperer (1080p) [Geo-blocked]
@@ -3847,6 +3867,8 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk_news/index.m3u8
 http://edge01.cdn.omxx.net/live/ar/dz/xx/echoruk/index.m3u8
 #EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="ElBiladTV.dz@SD" tvg-logo="https://i.imgur.com/7c1JjCd.png",El Bilad TV (1080p)
 http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
+#EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="ElHayatTV.dz@SD" tvg-logo="https://i.imgur.com/C0s1I8w.png",El Hayat TV (1080p)
+http://edge01.cdn.omxx.net/live/ar/dz/xx/el_hayat_algerie/index.m3u8
 #EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="ElHeddafTV.dz@SD" tvg-logo="https://i.imgur.com/cDkIDIA.png",El-Heddaf TV (1080p)
 https://live.elheddaftv.com:8081/elheddaftv/index.m3u8
 #EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="ElwataniaTV.dz@SD" tvg-logo="https://i.imgur.com/NKR8WFq.png",Elwatania TV (1080i)
