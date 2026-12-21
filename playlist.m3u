@@ -421,10 +421,8 @@ http://edge01.cdn.omxx.net/live/ar/ae/osn/mcm_top/index.m3u8
 http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="Melody.fr@SD" tvg-logo="https://i.imgur.com/9GVyQ6x.png",Melody (720p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/melody/live.livx/playlist.m3u8
-#EXTINF:-1 group-title="🇫🇷 France" tvg-id="Mezzo.fr@SD" tvg-logo="https://i.imgur.com/auNdGeW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Mezzo
-http://92.180.26.103/stream/62/index.m3u8
-#EXTINF:-1 group-title="🇫🇷 France" tvg-id="MezzoLive.fr@SD" tvg-logo="https://i.imgur.com/H9ytKPN.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36",Mezzo Live
-http://45.84.187.172:3001/udp/239.10.10.76:5000
+#EXTINF:-1 group-title="🇫🇷 France" tvg-id="Mezzo.fr@SD" tvg-logo="https://i.imgur.com/auNdGeW.png",Mezzo (1080p)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/mezzo/index.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="MGGTV.fr@SD" tvg-logo="https://i.imgur.com/TFXXcIB.png",MGG TV
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="MonteCarloDigitalTelevision.fr@HD" tvg-logo="https://i.imgur.com/99h8F1y.jpeg",Monte Carlo Digital Television (1080p)
@@ -549,7 +547,7 @@ https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="Sud1ere.fr@SD" tvg-logo="https://i.imgur.com/kBlGH1K.png",Sud1ere (1080p)
 https://edge20.vedge.infomaniak.com/livecast/ik:33dm08/manifest.m3u8
-#EXTINF:-1 group-title="🇫🇷 France" tvg-id="Syfy.fr@SD" tvg-logo="https://i.imgur.com/gUOXdjv.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",Syfy
+#EXTINF:-1 group-title="🇫🇷 France" tvg-id="Syfy.fr@SD" tvg-logo="https://i.imgur.com/gUOXdjv.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3",Syfy (France)
 http://99.27.51.147:8080/SYFY/index.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="T18.fr@HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Logo_de_la_chaine_T18.svg/500px-Logo_de_la_chaine_T18.svg.png",T18 (1080p)
 https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/t18/t18-dm.m3u8
@@ -661,6 +659,8 @@ https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="WalkerTexasRanger.us@France" tvg-logo="https://i.imgur.com/0N7EhuD.png",Walker Texas Ranger
 https://jmp2.uk/plu-635659445b4c4700076d2ad1.m3u8
+#EXTINF:-1 group-title="🇫🇷 France" tvg-id="WarnerTV.fr@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png",Warner TV (France)
+http://edge02.cdn.omxx.net/live/fr/fr/unit/warner_tv_next/index.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="Yaquelaveritequicompte.us@France" tvg-logo="https://i.imgur.com/MDHN2Vc.png",Y'a que la verite qui compte
 https://jmp2.uk/plu-612e044c970e6f00083bcf3b.m3u8
 #EXTINF:-1 group-title="🇫🇷 France" tvg-id="ZeeOne.uk@French" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Zee_One_Logo_2025.png",Zee One French (720p)
@@ -1741,6 +1741,8 @@ https://5929b138b139d.streamlock.net/RadioIbizaTV/livestream/playlist.m3u8
 http://wms.shared.streamshow.it/visualradio/mp4:visualradio/playlist.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="RadioIglesiasSardegna.it@SD" tvg-logo="https://i.imgur.com/KDtVpLl.png",Radio Iglesias Sardegna (576p) [Geo-blocked]
 https://59d7d6f47d7fc.streamlock.net/visualradio/visualradio/playlist.m3u8
+#EXTINF:-1 group-title="IT" tvg-id="RadioItaliaTrendTV.it@SD" tvg-logo="https://i.imgur.com/HNrKqGM.png",Radio Italia Trend TV (720p)
+https://amg00745-radioitailaspa-radioitalia-rakuten-sucsc.amagi.tv/hls/amagi_hls_data_rakutenAA-radioitalia-rakuten/CDN/master.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="RadioItaliaTV.it@SD" tvg-logo="https://i.imgur.com/XqNhQp6.png",Radio Italia TV (576p)
 https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="RadioMonteCarloTV.it@SD" tvg-logo="https://i.imgur.com/by9XvWF.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",Radio Monte Carlo TV
@@ -1757,6 +1759,8 @@ https://200912.global.ssl.fastly.net/646b335e2291a2022444bb7c/live_abeef7b090371
 https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="RadioTaorminaSicilia.it@SD" tvg-logo="https://i.imgur.com/SrhtocV.png",Radio Taormina Sicilia (720p) [Not 24/7]
 https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
+#EXTINF:-1 group-title="IT" tvg-id="RadioTicinoChannel.it@SD" tvg-logo="https://i.imgur.com/aY715xZ.png",Radio Ticino Channel (1080p)
+https://radioticino.com/tv.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="RadioTVSerieA.it@SD" tvg-logo="https://www.legaseriea.it/assets/radiotv-logo.svg",Radio TV Serie A
 https://tinyurl.com/RadioTVSerieA
 #EXTINF:-1 group-title="IT" tvg-id="RadioZeta.it@SD" tvg-logo="https://i.imgur.com/K2xLMin.png",Radio Zeta (1080p)
@@ -2219,6 +2223,8 @@ https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz25
 https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8
 #EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="2MMonde.ma@HD" tvg-logo="https://i.imgur.com/MvpntzA.png",2M Monde HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8
+#EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="AflamTV.ma@SD" tvg-logo="https://i.imgur.com/XqQxO9J.png",Aflam TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/aflam/index.m3u8
 #EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="AlMaghribia.ma@SD" tvg-logo="https://i.imgur.com/7GaahYh.png",Al Maghribia (1080p)
 http://185.9.2.18/chid_205/index.m3u8
 #EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="Arryadia.ma@SD" tvg-logo="https://i.imgur.com/XjzK3gZ.png",Arryadia (720p)
@@ -2227,6 +2233,8 @@ http://149.100.11.252:8000/play/a065/index.m3u8
 https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8
 #EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="CNA.dz@SD" tvg-logo="https://i.imgur.com/Ki3ySUE.png",CNA (Algeria) (360p) [Not 24/7]
 https://live.creacast.com/cna/stream/playlist.m3u8
+#EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="LaayouneTV.ma@SD" tvg-logo="https://www.snrt.ma/sites/default/files/2023-04/laayoune.png",Laayoune TV (720p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/laayoune/index.m3u8
 #EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="MBC5.ae@SD" tvg-logo="https://i.imgur.com/fRWaDyF.png",MBC 5 (1080p)
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8
 #EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="Medi1TVAfrique.ma@SD" tvg-logo="https://i.imgur.com/a20DHnj.png",Medi1TV Afrique (1080p)
@@ -2237,6 +2245,10 @@ https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3
 https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
 #EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="StoryChannelTV.ma@SD" tvg-logo="https://i.imgur.com/ZBV6xph.png",StoryChannel TV (720p)
 https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="TamazightTV.ma@SD" tvg-logo="https://i.imgur.com/fm6S7we.png",Tamazight TV (576p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tamazight/index.m3u8
+#EXTINF:-1 group-title="🇲🇦 Maroc" tvg-id="TeleMaroc.ma@SD" tvg-logo="https://freebox.cdn.scw.iliad.fr/medium_Tele_Maroc_900x800_ffdee4d2e4.png",Tele Maroc (1080p)
+http://edge02.cdn.omxx.net/live/ar/ma/xx/tele_maroc/index.m3u8
 #EXTINF:-1 group-title="QA" tvg-id="AlJazeeraDocumentary.qa@SD" tvg-logo="https://i.imgur.com/5dNJlLo.png",Al Jazeera Documentary (1080p) [Geo-blocked]
 https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8
 #EXTINF:-1 group-title="QA" tvg-id="AlMaarefTV.qa@SD" tvg-logo="https://i.imgur.com/QFnztgo.png",Al Maaref TV (1080p)
@@ -2397,6 +2409,8 @@ https://streaming01.gestec-video.com/hls/artequatreAlacanti.m3u8
 http://217.182.77.27/live/alcarriatv-livestream.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Almeria24hTV.es@SD" tvg-logo="https://i.imgur.com/GFjWtrV.png",Almeria 24h TV (1080p)
 https://broadcast1.radioponiente.org/almeria24h_aac/index.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="AMCBreak.es@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d3/AMC_Break_Print.svg/revision/latest/scale-to-width-down/512",AMC Break (540p)
+http://edge02.cdn.omxx.net/live/es/es/unit/blaze/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="AMCEurope.uk@Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png",AMC Europe Spain (720p)
 http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Anaylos7.us@Spain" tvg-logo="https://i.imgur.com/X5g6gXS.png",Ana y los 7
@@ -2439,8 +2453,8 @@ https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfib
 https://betistv-live.flumotion.com/amIKPhPFcG88HBZ85cpsVg/1797551083/betistv/live_all/playlist.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="BobEsponja.de@ES" tvg-logo="https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png",Bob Esponja (720p)
 https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8
-#EXTINF:-1 group-title="ES" tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png",Boing (Spain)
-http://digisat.ddns.net:4022/udp/239.0.5.177:8208
+#EXTINF:-1 group-title="ES" tvg-id="Boing.es@SD" tvg-logo="https://i.imgur.com/nUYuCAP.png",Boing (Spain) (720p)
+http://edge02.cdn.omxx.net/live/es/es/unit/boing/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="BomCine.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Logo-bom.svg/960px-Logo-bom.svg.png",Bom Cine (576p)
 https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="BonDiaTV.es@SD" tvg-logo="https://i.imgur.com/VgRCu2U.png",Bon Dia TV (1080p)
@@ -2451,6 +2465,8 @@ https://cdn.liveplustv.com/v1/live/btl-tv/master.m3u8
 https://stream.burrianateve.com:8443/hls/abr_burrianateve/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="CadenaEliteGranada.es@SD" tvg-logo="https://i.imgur.com/3yeGDTP.png",Cadena Elite Granada (720p) [Not 24/7]
 https://cloudvideo.servers10.com:8081/8004/index.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="Calle13Universal.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/2c/Calle13_logo.svg",Calle 13 Universal (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/calle_13_fhd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Canal3TVBiar.es@SD" tvg-logo="https://i.imgur.com/cnKCZkK.png",Canal 3 TV Biar (480p) [Not 24/7]
 https://avantstreaming.es/hls/canal3.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Canal4Catalunya.es@SD" tvg-logo="https://i.imgur.com/tQh8C3s.png",Canal 4 Catalunya (1080p)
@@ -2539,8 +2555,16 @@ https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8
 https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="CrimenHistoria.es@SD" tvg-logo="https://images.pluto.tv/channels/64ddcbb14c5ed80008fad416/colorLogoPNG.png",Crimen & Historia (720p)
 https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="Cuatro.es@SD" tvg-logo="https://i.imgur.com/NYLnABb.png",Cuatro (576p)
+http://edge02.cdn.omxx.net/live/es/es/unit/cuatro_fhd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="CurroJimenez.us@Spain" tvg-logo="https://i.imgur.com/e3biTY5.png",Curro Jimenez
 https://jmp2.uk/plu-5f1acd36779de70007a680d1.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="DAZN1.uk@Spain" tvg-logo="https://i.imgur.com/2Z2EmZF.png",DAZN 1 Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="DAZN3.uk@Spain" tvg-logo="https://i.imgur.com/2rXsq2m.png",DAZN 3 Spain (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="DAZNF1.uk@Spain" tvg-logo="https://i.imgur.com/yFCr5XX.png",DAZN F1 (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="DejatedeHistoriasTV.es@SD" tvg-logo="https://i.imgur.com/Vortgm7.png",Dejate de Historias TV
 https://limited44.todostreaming.es/live/dejatedeh-livestream.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="DetectiveConan.us@Spain" tvg-logo="https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512",Detective Conan
@@ -2551,6 +2575,10 @@ https://streaming.cloud.innovasur.es/mmj2/index.m3u8
 https://streaming.cloud.innovasur.es/mmj/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="DistritoTV.es@SD" tvg-logo="https://i.imgur.com/AqGIoIt.png",Distrito TV (1080p)
 https://nlb2-live.emitstream.com/hls/3mn7wpcv7hbmxmdzaxap/master.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="Divinity.es@SD" tvg-logo="https://i.imgur.com/o7fvEr6.png",Divinity (720p)
+http://edge02.cdn.omxx.net/live/es/es/unit/divinity/index.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="DKISS.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/DKISS_2019_logo.svg/960px-DKISS_2019_logo.svg.png",DKISS (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/dkiss/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="DMAX.es@SD" tvg-logo="https://i.imgur.com/En2sLlW.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",DMAX (Spain)
 http://90.163.85.113:8093/stream/51/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="DurangaldekoTelebista.es@SD" tvg-logo="https://i.imgur.com/qdlW6cg.png",Durangaldeko Telebista (576p)
@@ -2655,6 +2683,8 @@ https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 http://192.168.1.36:8080/canal.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="LaSeptima.es@HD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8d/La_S%C3%A9ptima_2026_II.svg/revision/latest?cb=20261106050649",La Septima (1080p)
 https://cache2.zapitv.com/live/eds_c2/la_septima/dash_live_ez/la_septima.mpd
+#EXTINF:-1 group-title="ES" tvg-id="LaSexta.es@SD" tvg-logo="https://i.imgur.com/aKV5voq.png",La Sexta (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/la_sexta_fhd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="LancelotTVLanzarote.es@SD" tvg-logo="https://i.imgur.com/RlzVIJP.png",Lancelot TV Lanzarote (404p)
 https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="LiraTV.es@SD" tvg-logo="https://i.imgur.com/hBswXYZ.png",LiraTV (720p)
@@ -2705,6 +2735,8 @@ https://appletree-mytimespain-rakuten.amagi.tv/playlist.m3u8
 https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="NegociosTV.es@SD" tvg-logo="https://m.media-amazon.com/images/I/21HEgSJn2gL.png",Negocios TV (1080p)
 https://streaming013.gestec-video.com/hls/negociostv.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="Neox.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Neox_2023_logo.svg/500px-Neox_2023_logo.svg.png",Neox (720p)
+http://edge02.cdn.omxx.net/live/es/es/unit/neox_hd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Nickelodeon.es@HD" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon (Spain) HD (720p)
 http://edge01.cdn.omxx.net/live/es/es/unit/nickelodeon/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Nortevision.es@SD" tvg-logo="https://i.imgur.com/C5SYw7B.png",Nortevision (1080p)
@@ -2843,8 +2875,12 @@ https://cloudvideo.servers10.com:8081/8026/tracks-v1a1/index.m3u8
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Squirrel.es@SD" tvg-logo="https://i.imgur.com/9y8VcBr.png",Squirrel (576p)
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="StarChannel.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Star_Channel_2020.svg/960px-Star_Channel_2020.svg.png",Star Channel (Spain) (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/fox/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="SX3.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960px-SX3_logo.svg.png",SX3 (1080p) [Geo-blocked]
 https://directes-tv-cat.3catdirectes.cat/live-content/super3-hls/master.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="Syfy.es@SD" tvg-logo="https://i.imgur.com/4fMWhUE.png",Syfy (Spain) (406p)
+http://edge02.cdn.omxx.net/live/es/es/unit/syfy_fhd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Tac12CampdeTarragona.es@SD" tvg-logo="https://i.imgur.com/XHOVbSu.png",Tac12 Camp de Tarragona (1080p)
 https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Taroteame.es@SD" tvg-logo="",Taroteame (576p)
@@ -2863,6 +2899,8 @@ https://tvdirecto.teleelx.es/stream/teleelx.m3u8
 https://video.telesafor.com/hls/video.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="TeleBilbao.es@SD" tvg-logo="https://i.imgur.com/x2HmBq1.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160",TeleBilbao (384p)
 https://tbilbo.dyndns.org/hls/stream.m3u8
+#EXTINF:-1 group-title="ES" tvg-id="Telecinco.es@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Telecinco.svg/500px-Telecinco.svg.png",Telecinco (Spain) (1080p)
+http://edge02.cdn.omxx.net/live/es/es/unit/telecinco_fhd/index.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Teledeporte.es@SD" tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png",Teledeporte (720p) [Geo-blocked]
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 #EXTINF:-1 group-title="ES" tvg-id="Teleganes.es@SD" tvg-logo="https://i.imgur.com/BXyplMX.png",Teleganes (720p)
@@ -3065,6 +3103,8 @@ https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8
 http://176.65.153.40:6002/play/a013/index.m3u8
 #EXTINF:-1 group-title="TR" tvg-id="CayTV.tr@SD" tvg-logo="https://i.imgur.com/ndupxwu.png",Cay TV (720p) [Geo-blocked]
 https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8
+#EXTINF:-1 group-title="TR" tvg-id="CBC.az@SD" tvg-logo="https://i.imgur.com/wVT0dwO.png",CBC (Azerbaijan) [Geo-blocked]
+http://185.118.50.218/cbc/video.m3u8
 #EXTINF:-1 group-title="TR" tvg-id="CiftciTV.tr@SD" tvg-logo="https://i.imgur.com/CLzP4vL.png",Ciftci TV (720p) [Not 24/7]
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8
 #EXTINF:-1 group-title="TR" tvg-id="Cine1.tr@SD" tvg-logo="https://www.cine1.com.tr/img/cine1loogo.png",Cine 1 (1080p)
@@ -3773,6 +3813,10 @@ https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
 https://d1si3n1st4nkgb.cloudfront.net/10502/88896001/hls/master.m3u8?ads.xumo_channelId=88896001
 #EXTINF:-1 group-title="UK" tvg-id="NewMediaTV.uk@SD" tvg-logo="https://i.imgur.com/oKPQX1q.png",New Media TV (720p)
 https://cdn3.wowza.com/5/L1Uzd2FrbVlLRG1W/live/smil:nmtvuk.smil/playlist.m3u8
+#EXTINF:-1 group-title="UK" tvg-id="NickJr.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Nick_Jr._logo_2023_(outline).svg/960px-Nick_Jr._logo_2023_(outline).svg.png",Nick Jr. (United Kingdom) (1080p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8
+#EXTINF:-1 group-title="UK" tvg-id="NickJrToo.uk@SD" tvg-logo="https://i.imgur.com/Fa9Nqt9.png",Nick Jr. Too (540p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="Nickelodeon.uk@SD" tvg-logo="https://i.imgur.com/E84jnP8.png",Nickelodeon (United Kingdom) (1080p)
 http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="NollyAfrica.uk@SD" tvg-logo="https://i.imgur.com/IxtGpti.png",Nolly Africa (1080p)
@@ -3993,6 +4037,8 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/one/index.m3u8
 https://qudsunatv-live.cdnnew.com/qudsunatv/qudsuna.m3u8
 #EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="StoryChannelTV.ma@SD" tvg-logo="https://i.imgur.com/ZBV6xph.png",StoryChannel TV (720p)
 https://136044159.r.cdnsun.net/storychannel.m3u8
+#EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="TV1.dz@SD" tvg-logo="https://i.imgur.com/F0DOrxX.png",TV1 (Algeria) (1080p)
+http://edge02.cdn.omxx.net/live/ar/dz/xx/program_national/index.m3u8
 #EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="TV2.dz@SD" tvg-logo="https://i.imgur.com/VEb631f.png",TV2 (Algeria) (1080p)
 http://185.9.2.18/chid_347/index.m3u8
 #EXTINF:-1 group-title="🇩🇿 Algérie" tvg-id="TV3.dz@SD" tvg-logo="https://i.imgur.com/EQTGCbm.png",TV3 (Algeria) (1080p)
