@@ -1523,6 +1523,8 @@ https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/p
 https://srvx1.selftv.video/dmchannel/live/playlist.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="MariaVisionItalia.it@SD" tvg-logo="https://i.imgur.com/gP3XAlV.jpeg",Maria Vision Italia (1080p)
 https://1601580044.rsc.cdn77.org/live/_jcn_/amlst:CHANNEL_2/playlist.m3u8
+#EXTINF:-1 group-title="IT" tvg-id="MatchMusic.it@HD" tvg-logo="",Match Music (1080p)
+https://5a1178b42cc03.streamlock.net/MATCHMUSIC/MATCHMUSIC/playlist.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="MediasetExtra.it@SD" tvg-logo="https://i.imgur.com/G51Lvah.png",Mediaset Extra (540p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mediaset_extra/live.livx/playlist.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="MediasetItalia.it@SD" tvg-logo="https://i.imgur.com/F4gyqhw.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36",Mediaset Italia (1080p)
@@ -1635,7 +1637,7 @@ https://jmp2.uk/plu-63c923944207be0007fd0887.m3u8
 https://jmp2.uk/plu-62e7fb67478a5b0007e6c50c.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="PrimaFree.it@SD" tvg-logo="https://irp.cdn-website.com/184bfd6a/MOBILE/jpg/477.jpg",Prima Free (720p)
 https://5f22d76e220e1.streamlock.net/primafree/primafree/playlist.m3u8
-#EXTINF:-1 group-title="IT" tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png",Prima TV (Italy) (720p)
+#EXTINF:-1 group-title="IT" tvg-id="PrimaTV.it@SD" tvg-logo="https://i.imgur.com/HE9c8Sk.png",Prima TV (720p)
 https://5db313b643fd8.streamlock.net/PrimaTV/PrimaTV/playlist.m3u8
 #EXTINF:-1 group-title="IT" tvg-id="PrimAntennaTV.it@SD" tvg-logo="https://i.imgur.com/4Bx2321.png",PrimAntenna TV (720p)
 https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
@@ -3183,6 +3185,8 @@ http://94.130.33.171:8089/29/index.m3u8
 http://94.130.33.171:8089/54/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="5Cops.us@UK" tvg-logo="https://i.imgur.com/QFPRaXK.png",5 Cops
 https://jmp2.uk/plu-5d2c571faeb3e2738ae27933.m3u8
+#EXTINF:-1 group-title="UK" tvg-id="5Drama.uk@SD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/5DRAMA.svg",5Drama (1080p)
+http://94.130.33.171:8089/33/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="5STAR.uk@SD" tvg-logo="https://i.imgur.com/PI11s9s.png",5STAR (1080p)
 http://94.130.33.171:8089/31/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="5USA.uk@SD" tvg-logo="https://i.imgur.com/Pi7so2l.png",5USA (1080p)
@@ -3201,7 +3205,7 @@ https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/
 https://stream.ecable.tv/afrobeats/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="AhlulbaytTV.uk@SD" tvg-logo="https://i.imgur.com/lNGJGjy.png",Ahlulbayt TV (1080p)
 https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
-#EXTINF:-1 group-title="UK" tvg-id="AkaalChannel.uk@SD" tvg-logo="https://i.imgur.com/K81vNbk.png",Akaal Channel (396p) [Geo-blocked]
+#EXTINF:-1 group-title="UK" tvg-id="AkaalChannel.uk@SD" tvg-logo="https://i.imgur.com/K81vNbk.png",Akaal Channel (396p)
 https://cdn-globecast.akamaized.net/live/eds/akaal_tv/hls1_smart_akaal/akaal_tv.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="AlHiwarTV.uk@SD" tvg-logo="https://i.imgur.com/UjOxwdd.png",Al Hiwar TV (1080p) [Not 24/7]
 https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8
@@ -3372,7 +3376,7 @@ http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="ClubbingTV.us@UK" tvg-logo="https://i.imgur.com/MyiA92q.png",Clubbing TV UK (720p)
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="CNBCUK.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/CNBC_2025.svg/960px-CNBC_2025.svg.png",CNBC UK (1080p)
-https://amg01079-nbcuuk-amg01079c2-samsung-gb-1258.playouts.now.amagi.tv/playlist.m3u8
+http://94.130.33.171:8089/202/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="ComedyCentral.uk@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png",Comedy Central (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="CSICrimeSceneInvestigation.de@GB" tvg-logo="https://images.pluto.tv/channels/6304f8d5ffb61000071ab478/colorLogoPNG.png",CSI: Crime Scene Investigation
@@ -3397,6 +3401,8 @@ https://amg00276-amg00276c2-samsung-gb-3485.playouts.now.amagi.tv/playlist.m3u8
 https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="E4.uk@SD" tvg-logo="https://i.imgur.com/22MfjF4.png",E4 (1080p)
 http://85.237.89.70:9590/uk-s/E4/index.m3u8
+#EXTINF:-1 group-title="UK" tvg-id="EDGEsport.uk@SD" tvg-logo="https://i.imgur.com/bgQ6kz7.png",EDGEsport
+https://tinyurl.com/EDGSASIA
 #EXTINF:-1 group-title="UK" tvg-id="EnglishClubTV.uk@SD" tvg-logo="https://i.imgur.com/9FMvaRK.png",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="Eurosport1.fr@UK" tvg-logo="https://i.imgur.com/olQJgm7.png",Eurosport 1 UK (720p)
@@ -3463,8 +3469,8 @@ http://en.imamhossaintv.com/live/ih3.m3u8
 https://aenetworks-insidecrime-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="IranInternational.uk@SD" tvg-logo="https://i.imgur.com/55RpaF3.png",Iran International (1080p)
 https://hlspackager.akamaized.net/live/DB/IRAN_INTERNATIONAL/HLS/IRAN_INTERNATIONAL.m3u8
-#EXTINF:-1 group-title="UK" tvg-id="IslamChannel.uk@SD" tvg-logo="https://i.imgur.com/bJdFH7x.png",Islam Channel (576p) [Not 24/7]
-https://live.islamchannel.tv/live11/islamtv_english/bitrate1.isml/live.m3u8
+#EXTINF:-1 group-title="UK" tvg-id="IslamChannel.uk@SD" tvg-logo="https://i.imgur.com/bJdFH7x.png",Islam Channel (576p)
+https://dtfe3weh30eb8.cloudfront.net/out/v1/islamchannel/islamtv-english/hls-ts/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="ITV1.uk@London" tvg-logo="https://i.imgur.com/xwPekCF.png",ITV1 (1080p)
 http://85.237.89.70:9590/uk-s/ITV-1/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="ITV2.uk@SD" tvg-logo="https://i.imgur.com/2BpUK0W.png",ITV2 (1080p)
@@ -3649,6 +3655,8 @@ https://jmp2.uk/plu-5e9ed47c26ebb000074af566.m3u8
 http://94.130.33.171:8089/20/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="SkyMix.uk@SD" tvg-logo="https://i.imgur.com/hHEz5rq.png",Sky Mix (1080p)
 http://94.130.33.171:8089/43/index.m3u8
+#EXTINF:-1 group-title="UK" tvg-id="SkySportsMainEvent.uk@SD" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1301.png",Sky Sports Main Event (1080p)
+http://94.130.33.171:8089/115/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="SoReal.us@UK" tvg-logo="https://i.imgur.com/wZ2uj9d.png",So... Real UK (720p)
 https://all3media-soreal-1-gb.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="SparkTV.uk@SD" tvg-logo="https://i.imgur.com/svc98Kg.png",Spark TV (United Kingdom) (1080p)
@@ -3717,8 +3725,6 @@ https://all3media-international-undercoverboss-1-au.samsung.wurl.tv/playlist.m3u
 https://jmp2.uk/plu-5bd05b4694d45d266bc951f2.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="UtsavBharat.uk@SD" tvg-logo="https://i.imgur.com/IQ2n0WY.png",Utsav Bharat (720p)
 https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
-#EXTINF:-1 group-title="UK" tvg-id="UtsavPlus.uk@SD" tvg-logo="https://i.imgur.com/TERVtWT.png",Utsav Plus (720p)
-https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="VantageMusic.ee@UK" tvg-logo="https://vantagetv.ee/vantage_music.png",Vantage Music UK (1080p) [Geo-blocked]
 https://hls.vantagetv.co.uk/vmusicuk_stream/index.m3u8
 #EXTINF:-1 group-title="UK" tvg-id="WaterBear.ch@SD" tvg-logo="https://framerusercontent.com/images/41VQQ7F0fYlp1MX1N4Ixog5QnPI.png",WaterBear (1080p)
